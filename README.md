@@ -1,5 +1,8 @@
 # Time Deposit Refactoring Kata - Take-Home Assignment
 
+> **Solution:** built in Java. See [java/README.md](java/README.md) for how to run it and call the
+> endpoints, [ASSUMPTIONS.md](ASSUMPTIONS.md) and [AI_USAGE.md](AI_USAGE.md).
+
 ## Background
 
 At XA Bank, a junior developer implemented the domain logic for a time deposit (savings)
