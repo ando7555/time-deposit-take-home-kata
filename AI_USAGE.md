@@ -24,4 +24,4 @@ Claude Opus 5.5
 
 ## Cost
 
-TODO: subscription plan and monthly price. The token count for this session is not known.
+Claude Pro subscription, 75 PLN per month. There was no separate API spend, and the token count is not known.
